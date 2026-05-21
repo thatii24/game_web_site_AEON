@@ -1,16 +1,108 @@
-# React + Vite
+# AEON Game Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cinematic, multi-page game marketing website inspired by the AEON concept design.
+Built with React, Vite, Tailwind CSS, and Framer Motion for smooth transitions and interactive hero effects.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a game-promo website with a cinematic home hero, animated transitions, and supporting pages for story, worlds, media, editions, news, and contact.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 8
+- React Router DOM 7
+- Framer Motion
+- Tailwind CSS 3
+- ESLint
 
-## Expanding the ESLint configuration
+## Routes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `/` - Home
+- `/story` - Story
+- `/worlds` - Worlds
+- `/media` - Media
+- `/editions` - Editions
+- `/news` - News
+- `/contact` - Contact
+
+## Features
+
+- Fullscreen cinematic hero section
+- Overlay headline styling (`ENTER THE UNKNOWN`)
+- Floating particle animation in hero
+- Branded navbar with custom AEON and SHADOW styling
+- Steam CTA integration with custom icon
+- Reusable motion and UI components
+- Route transition animations using Framer Motion
+- Responsive layout optimized for desktop and 1920x1080 displays
+
+## Project Structure
+
+```text
+game_web_site/
+├─ public/
+│  └─ assets/
+├─ src/
+│  ├─ components/
+│  │  ├─ layout/
+│  │  ├─ motion/
+│  │  └─ ui/
+│  ├─ data/
+│  ├─ pages/
+│  ├─ App.jsx
+│  ├─ index.css
+│  └─ main.jsx
+├─ tailwind.config.js
+├─ postcss.config.js
+└─ package.json
+```
+
+## Getting Started
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start development server
+
+```bash
+npm run dev
+```
+
+### Create production build
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+## Scripts
+
+- `npm run dev` - Start local dev server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run lint checks
+
+## Main Assets
+
+- `public/assets/aeon-design-shot.png` - Hero background
+- `public/assets/steam-logo.png` - Steam icon
+- `public/assets/shadow-logo.png` - Shadow branding logo
+
+## Customization
+
+- Update page content in `src/data/content.js`
+- Replace branding/media assets in `public/assets/`
+- Adjust animation behavior in `src/components/motion/` and `src/pages/Home.jsx`
+
+## License
+
+This project is currently intended for portfolio/demo usage unless stated otherwise by the repository owner.
