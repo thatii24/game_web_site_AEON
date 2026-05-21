@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Rajdhani', system-ui, sans-serif;
+  background: #040713;
+  color: #d9ecff;
+  overflow-x: hidden;
+}
+
+.site-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 15% 5%, rgba(90, 179, 255, 0.35), transparent 30%),
+    radial-gradient(circle at 80% 25%, rgba(138, 98, 255, 0.22), transparent 35%),
+    linear-gradient(180deg, #040713 10%, #03030e 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.site-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.3) 0.5px, transparent 0.5px);
+  background-size: 2px 2px;
+  opacity: 0.06;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.16) 0%,
+    rgba(255, 255, 255, 0.03) 55%,
+    rgba(127, 216, 255, 0.08) 100%
+  );
+  border: 1px solid rgba(182, 233, 255, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.section-heading {
+  font-family: 'Orbitron', system-ui, sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.font-krona {
+  font-family: 'Krona One', system-ui, sans-serif;
+}
+
+@media (min-width: 1920px) and (min-height: 1080px) {
+  body {
+    font-size: 18px;
+  }
+}
